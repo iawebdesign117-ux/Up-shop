@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfumaria Up Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="topbar">FRETE GRÁTIS acima de R$199 para todo o Brasil</div>
+  <nav>
+    <h1>Perfumaria Up Shop</h1>
+    <ul id="menu">
+      <li><a href="#feminino">Feminino</a></li>
+      <li><a href="#masculino">Masculino</a></li>
+      <li><a href="#unissex">Unissex</a></li>
+      <li><a href="#infantil">Infantil</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <button id="cartBtn">🛒 Carrinho (<span id="cartCount">0</span>)</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Perfumes Femininos</h2>
+    <p>em até 6x sem juros</p>
+  </div>
+</section>
+
+<section class="categories">
+  <h2>Confira nossas Categorias</h2>
+  <div class="grid">
+    <div class="card" onclick="filter('feminino')">Feminino</div>
+    <div class="card" onclick="filter('masculino')">Masculino</div>
+    <div class="card" onclick="filter('unissex')">Unissex</div>
+    <div class="card" onclick="filter('infantil')">Infantil</div>
+  </div>
+</section>
+
+<section class="products" id="products">
+</section>
+
+<div id="cart" class="cart hidden">
+  <h3>Carrinho</h3>
+  <ul id="cartItems"></ul>
+  <button onclick="checkout()">Finalizar Compra</button>
+  <button onclick="toggleCart()">Fechar</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
